@@ -1,6 +1,6 @@
 const foods = [
   {
-    name: "Burger",
+    name: "Pizza",
     orders: 120,
     image: "https://picsum.photos/60?1",
   },
